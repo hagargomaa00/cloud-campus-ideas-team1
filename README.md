@@ -16,3 +16,4 @@ University students, instructors, and teaching assistants.
 * Keeps all course files in one clear place instead of scattered chats.
 * Saves time when looking for lectures or revision notes.
 * Makes study materials accessible from phones, tablets, or laptops.
+* Ensures students always access the latest updated version of every file.
